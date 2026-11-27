@@ -14,6 +14,42 @@
   ],
   "matched_variants_count": 227,
   "brands": {
+    "PEUGEOT": [
+      "EDC15",
+      "EDC15C",
+      "EDC15C3-C7"
+    ],
+    "ALFA ROMEO": [
+      "EDC15",
+      "EDC15C2",
+      "EDC15C5",
+      "EDC15C6",
+      "EDC15C7"
+    ],
+    "AUDI": [
+      "EDC15",
+      "EDC15+",
+      "EDC15C",
+      "EDC15C4",
+      "EDC15C5",
+      "EDC15C6",
+      "EDC15P+",
+      "EDC15V",
+      "EDC15VM",
+      "EDC15VM+",
+      "EDC15VMP"
+    ],
+    "OPEL": [
+      "EDC15",
+      "EDC15C",
+      "EDC15C2",
+      "EDC15C3",
+      "EDC15C4",
+      "EDC15C7",
+      "EDC15M",
+      "EDC15V",
+      "EDC15VM"
+    ],
     "BMW": [
       "EDC15",
       "EDC15C",
@@ -28,23 +64,37 @@
       "EDC15C6",
       "EDC15P"
     ],
-    "FIAT": [
+    "BENTLEY": [
       "EDC15",
-      "EDC15C2",
-      "EDC15C5",
-      "EDC15C6-C7",
-      "EDC15P"
-    ],
-    "ALFA ROMEO": [
-      "EDC15",
-      "EDC15C2",
+      "EDC15C",
+      "EDC15C4",
       "EDC15C5",
       "EDC15C6",
-      "EDC15C7"
+      "EDC15P+",
+      "EDC15V",
+      "EDC15VM",
+      "EDC15VMP"
     ],
-    "LANCIA": [
+    "CHEVROLET": [
       "EDC15",
       "EDC15C2",
+      "EDC15C3",
+      "EDC15C4",
+      "EDC15C7",
+      "EDC15M",
+      "EDC15V",
+      "EDC15VM"
+    ],
+    "CITROËN": [
+      "EDC15",
+      "EDC15C",
+      "EDC15C2",
+      "EDC15C3-C7"
+    ],
+    "CHRYSLER": [
+      "EDC15",
+      "EDC15C2",
+      "EDC15C3",
       "EDC15C5",
       "EDC15C6",
       "EDC15C7"
@@ -56,10 +106,60 @@
       "EDC15C6",
       "EDC15C7"
     ],
-    "CHRYSLER": [
+    "CUPRA": [
+      "EDC15",
+      "EDC15C",
+      "EDC15C4",
+      "EDC15C5",
+      "EDC15C6",
+      "EDC15P+",
+      "EDC15V",
+      "EDC15VM",
+      "EDC15VMP"
+    ],
+    "DACIA": [
+      "EDC15",
+      "EDC15C",
+      "EDC15C13",
+      "EDC15C2",
+      "EDC15C3",
+      "EDC15V"
+    ],
+    "VAUXHALL": [
       "EDC15",
       "EDC15C2",
       "EDC15C3",
+      "EDC15C4",
+      "EDC15C7",
+      "EDC15M",
+      "EDC15V",
+      "EDC15VM"
+    ],
+    "DS": [
+      "EDC15",
+      "EDC15C",
+      "EDC15C2",
+      "EDC15C3-C7"
+    ],
+    "MERCEDES-BENZ": [
+      "EDC15",
+      "EDC150",
+      "EDC15C0",
+      "EDC15C12",
+      "EDC15C2",
+      "EDC15C5",
+      "EDC15C6"
+    ],
+    "FIAT": [
+      "EDC15",
+      "EDC15C2",
+      "EDC15C5",
+      "EDC15C6-C7",
+      "EDC15P"
+    ],
+    "LANCIA": [
+      "EDC15",
+      "EDC15C2",
       "EDC15C5",
       "EDC15C6",
       "EDC15C7"
@@ -84,25 +184,39 @@
       "EDC15C7",
       "EDC15CC"
     ],
+    "INFINITI": [
+      "EDC15",
+      "EDC15C",
+      "EDC15C13",
+      "EDC15C2",
+      "EDC15C3",
+      "EDC15V"
+    ],
     "ISUZU": [
       "EDC15"
-    ],
-    "LAND ROVER": [
-      "EDC15",
-      "EDC15C4"
     ],
     "JAGUAR": [
       "EDC15",
       "EDC15C4"
     ],
-    "MERCEDES-BENZ": [
+    "LAND ROVER": [
       "EDC15",
-      "EDC150",
-      "EDC15C0",
-      "EDC15C12",
-      "EDC15C2",
+      "EDC15C4"
+    ],
+    "LAMBORGHINI": [
+      "EDC15",
+      "EDC15C",
+      "EDC15C4",
       "EDC15C5",
-      "EDC15C6"
+      "EDC15C6",
+      "EDC15P+",
+      "EDC15V",
+      "EDC15VM",
+      "EDC15VMP"
+    ],
+    "LEXUS": [
+      "EDC15",
+      "EDC15C9"
     ],
     "SMART": [
       "EDC15",
@@ -126,70 +240,6 @@
     "MITSUBISHI": [
       "EDC15C2"
     ],
-    "OPEL": [
-      "EDC15",
-      "EDC15C",
-      "EDC15C2",
-      "EDC15C3",
-      "EDC15C4",
-      "EDC15C7",
-      "EDC15M",
-      "EDC15V",
-      "EDC15VM"
-    ],
-    "CHEVROLET": [
-      "EDC15",
-      "EDC15C2",
-      "EDC15C3",
-      "EDC15C4",
-      "EDC15C7",
-      "EDC15M",
-      "EDC15V",
-      "EDC15VM"
-    ],
-    "VAUXHALL": [
-      "EDC15",
-      "EDC15C2",
-      "EDC15C3",
-      "EDC15C4",
-      "EDC15C7",
-      "EDC15M",
-      "EDC15V",
-      "EDC15VM"
-    ],
-    "PEUGEOT": [
-      "EDC15",
-      "EDC15C",
-      "EDC15C3-C7"
-    ],
-    "CITROËN": [
-      "EDC15",
-      "EDC15C",
-      "EDC15C2",
-      "EDC15C3-C7"
-    ],
-    "DS": [
-      "EDC15",
-      "EDC15C",
-      "EDC15C2",
-      "EDC15C3-C7"
-    ],
-    "RENAULT": [
-      "EDC15",
-      "EDC15C",
-      "EDC15C13",
-      "EDC15C2",
-      "EDC15C3",
-      "EDC15V"
-    ],
-    "DACIA": [
-      "EDC15",
-      "EDC15C",
-      "EDC15C13",
-      "EDC15C2",
-      "EDC15C3",
-      "EDC15V"
-    ],
     "NISSAN": [
       "EDC15",
       "EDC15C",
@@ -198,7 +248,18 @@
       "EDC15C3",
       "EDC15V"
     ],
-    "INFINITI": [
+    "PORSCHE": [
+      "EDC15",
+      "EDC15C",
+      "EDC15C4",
+      "EDC15C5",
+      "EDC15C6",
+      "EDC15P+",
+      "EDC15V",
+      "EDC15VM",
+      "EDC15VMP"
+    ],
+    "RENAULT": [
       "EDC15",
       "EDC15C",
       "EDC15C13",
@@ -214,41 +275,8 @@
       "EDC15C3",
       "EDC15V"
     ],
-    "SUZUKI": [
-      "EDC15",
-      "EDC15C2"
-    ],
-    "TOYOTA": [
-      "EDC15",
-      "EDC15C9"
-    ],
-    "LEXUS": [
-      "EDC15",
-      "EDC15C9"
-    ],
-    "VOLKSWAGEN": [
-      "EDC15",
-      "EDC15C",
-      "EDC15C4",
-      "EDC15C5",
-      "EDC15C6",
-      "EDC15P+",
-      "EDC15V",
-      "EDC15VM",
-      "EDC15VMP"
-    ],
-    "AUDI": [
-      "EDC15",
-      "EDC15+",
-      "EDC15C",
-      "EDC15C4",
-      "EDC15C5",
-      "EDC15C6",
-      "EDC15P+",
-      "EDC15V",
-      "EDC15VM",
-      "EDC15VM+",
-      "EDC15VMP"
+    "ROVER": [
+      "EDC15"
     ],
     "SEAT": [
       "EDC15",
@@ -272,40 +300,15 @@
       "EDC15VM",
       "EDC15VMP"
     ],
-    "CUPRA": [
+    "SUZUKI": [
       "EDC15",
-      "EDC15C",
-      "EDC15C4",
-      "EDC15C5",
-      "EDC15C6",
-      "EDC15P+",
-      "EDC15V",
-      "EDC15VM",
-      "EDC15VMP"
+      "EDC15C2"
     ],
-    "PORSCHE": [
+    "TOYOTA": [
       "EDC15",
-      "EDC15C",
-      "EDC15C4",
-      "EDC15C5",
-      "EDC15C6",
-      "EDC15P+",
-      "EDC15V",
-      "EDC15VM",
-      "EDC15VMP"
+      "EDC15C9"
     ],
-    "LAMBORGHINI": [
-      "EDC15",
-      "EDC15C",
-      "EDC15C4",
-      "EDC15C5",
-      "EDC15C6",
-      "EDC15P+",
-      "EDC15V",
-      "EDC15VM",
-      "EDC15VMP"
-    ],
-    "BENTLEY": [
+    "VOLKSWAGEN": [
       "EDC15",
       "EDC15C",
       "EDC15C4",
@@ -321,9 +324,6 @@
       "EDC15C11-3",
       "EDC15C2",
       "EDC15VM"
-    ],
-    "ROVER": [
-      "EDC15"
     ]
   }
 }
